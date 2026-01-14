@@ -1,0 +1,8 @@
+django>=5.0
+djangorestframework
+langchain
+langchain-openai
+pgvector
+psycopg2-binary
+python-dotenv
+openai
